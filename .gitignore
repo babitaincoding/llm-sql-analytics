@@ -1,7 +1,18 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
+*.py[cod]
 *$py.class
+
+# Database
+*.db
+*.sqlite3
+*.sqlite3
+
+#OS
+.DS_Store
+Thumbs.db
+
 
 # C extensions
 *.so
@@ -155,6 +166,7 @@ activemq-data/
 .venv
 env/
 venv/
+.venv/
 ENV/
 env.bak/
 venv.bak/

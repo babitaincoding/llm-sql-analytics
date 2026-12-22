@@ -1,0 +1,9 @@
+
+pandas
+streamlit
+google-genai
+python-dotenv
+plotly
+sqlglot
+pytest
+openpyxl
